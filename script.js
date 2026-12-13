@@ -124,7 +124,9 @@ async function loadParts() {
 // Load cards for selected part.
 async function loadCards(partNumber) {
   try {
-    const response = await fetch("./api/v1/parts/" + partNumber + ".json");
+    const partFileName = partNumber === "Special" ? "special" : partNumber;
+    const response = await fetch("./api/v1/parts/" + partFileName + ".json");
+    
     allCardData = await response.json();
 
     cardSelect.innerHTML = '<option value="">Choose a card</option>';

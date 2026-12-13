@@ -107,7 +107,8 @@ You can also test the project online by clicking [here](https://fchavonet.github
 
 ## What's Next?
 
-- Complete the card database with all missing entries.
+- Crop images that aren't cropped properly.
+- Replace images that are low-resolution.
 - Complete prism masks for holographic cards.
 
 ## Thanks

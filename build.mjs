@@ -115,7 +115,7 @@ export function determineCardRarity(rarityValue) {
     "regular",
     "prism",
     "special",
-    "metal",
+    "laser",
     "promo"
   ];
 
@@ -155,6 +155,10 @@ export async function convertRowToCard(csvRow) {
 
   if (partNumber === "95_ex") {
     partName = "'95 EX";
+  }
+
+  if (partNumber === "special") {
+    partName = "Special";
   }
 
   if (!isValidValue(partNumber)) {
@@ -199,10 +203,14 @@ export async function convertRowToCard(csvRow) {
 
   if (isValidValue(csvRow.title_en)) {
     cardObject.title_en = String(csvRow.title_en);
+  } else {
+    cardObject.title_en = "";
   }
 
   if (isValidValue(csvRow.title_fr)) {
     cardObject.title_fr = String(csvRow.title_fr);
+  } else {
+    cardObject.title_fr = "";
   }
 
   cardObject.front_image_url = frontImageUrl;
@@ -338,7 +346,12 @@ export async function buildApiFiles() {
     const partNumber = cardsByPartEntries[i][0];
     const cardsInPart = cardsByPartEntries[i][1];
 
-    await writeJsonFile(OUTPUT_DIRECTORY + "/parts/" + partNumber + ".json", cardsInPart);
+    const partFileName = partNumber === "Special" ? "special" : partNumber;
+
+    await writeJsonFile(
+      OUTPUT_DIRECTORY + "/parts/" + partFileName + ".json",
+      cardsInPart
+    );
 
     if (partNumber === "'95") {
       await writeJsonFile(OUTPUT_DIRECTORY + "/parts/95.json", cardsInPart);
