@@ -3,11 +3,11 @@
   "part": "Special",
   "number": "010",
   "year": 1993,
-  "rarity": "regular",
+  "rarity": "promo",
   "title_jp": "孫悟空突撃！",
   "title_en": "Goku charges!",
   "title_fr": "Son Goku passe à l’attaque !",
   "front_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/front/part_special/part_special-010.webp",
   "back_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/back/part_special/part_special-010.webp",
-  "updated_at": "2026-12-13T09:29:58.780Z"
+  "updated_at": "2026-12-13T09:42:08.830Z"
 }

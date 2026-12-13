@@ -3,11 +3,11 @@
   "part": "Special",
   "number": "002",
   "year": 1993,
-  "rarity": "regular",
+  "rarity": "promo",
   "title_jp": "ドラゴンボールはどこに？",
   "title_en": "Where are the Dragon Balls!?",
   "title_fr": "Où sont les boules de cristal ?!",
   "front_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/front/part_special/part_special-002.webp",
   "back_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/back/part_special/part_special-002.webp",
-  "updated_at": "2026-12-13T09:29:58.777Z"
+  "updated_at": "2026-12-13T09:42:08.825Z"
 }

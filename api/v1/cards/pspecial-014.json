@@ -3,11 +3,11 @@
   "part": "Special",
   "number": "014",
   "year": 1993,
-  "rarity": "regular",
+  "rarity": "promo",
   "title_jp": "孫悟空の結婚",
   "title_en": "Son Goku's wedding",
   "title_fr": "Le mariage de Son Goku",
   "front_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/front/part_special/part_special-014.webp",
   "back_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/back/part_special/part_special-014.webp",
-  "updated_at": "2026-12-13T09:29:58.781Z"
+  "updated_at": "2026-12-13T09:42:08.832Z"
 }
