@@ -111,7 +111,7 @@ async function loadParts() {
     for (const partNumber in metadata.parts) {
       const option = document.createElement("option");
       option.value = partNumber;
-      option.textContent = "Part " + partNumber;
+      option.textContent = "Part " + (partNumber === "special" ? "Special" : partNumber);
       partSelect.appendChild(option);
     }
 
@@ -126,7 +126,7 @@ async function loadCards(partNumber) {
   try {
     const partFileName = partNumber === "Special" ? "special" : partNumber;
     const response = await fetch("./api/v1/parts/" + partFileName + ".json");
-    
+
     allCardData = await response.json();
 
     cardSelect.innerHTML = '<option value="">Choose a card</option>';
@@ -167,7 +167,7 @@ async function displayCardDetails(selectedCard) {
     '<span class="font-semibold">Part:</span> ' + cardData.part,
     '<span class="font-semibold">Number:</span> ' + cardData.number,
     '<span class="font-semibold">Year:</span> ' + cardData.year,
-    '<span class="font-semibold">Rarity:</span> ' + cardData.rarity,
+    '<span class="font-semibold">Rarity:</span> ' + cardData.rarity.charAt(0).toUpperCase() + cardData.rarity.slice(1),
     '<img class="inline" src="https://flagsapi.com/JP/flat/16.png"> ' + cardData.title_jp,
     '<img class="inline" src="https://flagsapi.com/US/flat/16.png"> ' + cardData.title_en,
     '<img class="inline" src="https://flagsapi.com/FR/flat/16.png"> ' + cardData.title_fr
