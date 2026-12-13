@@ -1,6 +1,6 @@
 {
   "id": "pspecial-021",
-  "part": "special",
+  "part": "Special",
   "number": "021",
   "year": 1993,
   "rarity": "regular",
@@ -9,5 +9,5 @@
   "title_fr": "Pourvu qu'il arrive à temps !",
   "front_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/front/part_special/part_special-021.webp",
   "back_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/back/part_special/part_special-021.webp",
-  "updated_at": "2026-11-11T14:54:41.021Z"
+  "updated_at": "2026-12-13T09:29:58.783Z"
 }

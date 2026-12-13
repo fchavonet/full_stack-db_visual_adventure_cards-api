@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-11-11T14:54:41.116Z",
+  "generated_at": "2026-12-13T09:29:58.958Z",
   "counts": {
     "parts": 8,
-    "cards": 333
+    "cards": 343
   },
   "parts": {
     "1": {
@@ -26,8 +26,8 @@
       "total_cards": 42,
       "year": 1992
     },
-    "special": {
-      "total_cards": 39,
+    "Special": {
+      "total_cards": 49,
       "year": 1993
     },
     "'95": {

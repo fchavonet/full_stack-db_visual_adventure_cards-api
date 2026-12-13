@@ -1,6 +1,6 @@
 {
   "id": "pspecial-023",
-  "part": "special",
+  "part": "Special",
   "number": "023",
   "year": 1993,
   "rarity": "regular",
@@ -9,5 +9,5 @@
   "title_fr": "Le combat décisif ultime !",
   "front_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/front/part_special/part_special-023.webp",
   "back_image_url": "https://fchavonet.github.io/full_stack-db_visual_adventure_cards-api/assets/images/back/part_special/part_special-023.webp",
-  "updated_at": "2026-11-11T14:54:41.022Z"
+  "updated_at": "2026-12-13T09:29:58.784Z"
 }
