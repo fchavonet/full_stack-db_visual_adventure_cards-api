@@ -15,7 +15,7 @@ Dragon Ball and all related characters are trademarks of Akira Toriyama, Bandai,
 ## Objectives
 
 - Provide complete metadata for Dragon Ball Visual Adventure cards.
-- Allow developers to re trieve card information programmatically.
+- Allow developers to retrieve card information programmatically.
 - Support collectors in tracking, sorting, and displaying their collections.
 - Maintain an open-source resource for the Dragon Ball community.
 
@@ -43,6 +43,7 @@ Dragon Ball and all related characters are trademarks of Akira Toriyama, Bandai,
 | `package-lock.json` | Automatically generated file to lock installed NPM dependency versions.                 |
 | `.github`           | Contains GitHub Actions workflows to automate API generation and testing.               |
 | `.gitignore`        | Specifies files and folders to be ignored by Git.                                       |
+| `LICENSE`           | Defines the terms and conditions for using, modifying, and distributing the project.    |
 | `README.md`         | The README file you are currently reading 😉.                                           |
 
 ## Installation & Usage
