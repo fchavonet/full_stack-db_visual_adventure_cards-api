@@ -39,6 +39,7 @@ Dragon Ball and all related characters are trademarks of Akira Toriyama, Bandai,
 | `test`              | Contains unit tests and scripts to validate API functionality.                          |
 | `build.mjs`         | Script used to generate the API from the CSV data and schema.                           |
 | `index.html`        | API documentation landing page.                                                         |
+| `script.js`         | Handles API requests and the interactive product demonstration.                         |
 | `package.json`      | Defines the Node.js project, dependencies, and scripts.                                 |
 | `package-lock.json` | Automatically generated file to lock installed NPM dependency versions.                 |
 | `.github`           | Contains GitHub Actions workflows to automate API generation and testing.               |
